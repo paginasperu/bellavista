@@ -1,3 +1,3 @@
 # AGENTS
 
-Leer el README global y los archivos bellavista/README.md y bellavista/changelog.md en el repositorio privado paginasperu/docs antes de trabajar.
+Leer README.md, bellavista/README.md, bellavista/changelog.md y directorio/guia-nuevas-demos.md en el repo privado paginasperu/docs. Pruebas locales y en producción obligatorias. Publicar solo con autorización del propietario.
