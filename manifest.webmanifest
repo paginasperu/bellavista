@@ -1,7 +1,7 @@
 {
   "name": "Bellavista",
   "short_name": "Bellavista",
-  "description": "Directorio independiente de negocios y promociones",
+  "description": "Directorio de promociones y negocios de Bellavista.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
